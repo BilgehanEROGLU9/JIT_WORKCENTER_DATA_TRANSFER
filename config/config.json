@@ -1,0 +1,197 @@
+{
+  "db": {
+    "local": {
+      "database": "tamponHatti",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mysql",
+      "username": "USERNAME",
+      "port": 3307,
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "decimalNumbers": true
+      }
+    },"uretim": {
+      "database": "uretim",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mysql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "decimalNumbers": true
+      }
+    },
+    "boyahane": {
+      "database": "aplas",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mysql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "decimalNumbers": true
+      },
+      "logging": false
+    },
+    "ees": {
+      "database": "EES_2025",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "decimalNumbers": true,
+        "multipleStatements": true
+      },
+      "logging": false
+    },
+    "canias": {
+      "database": "IASLIVE",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": false
+      },
+      "dialectOptions": {
+        "decimalNumbers": true,
+        "multipleStatements": true
+      },
+      "logging": false
+    }, "connectorDB": {
+      "database": "ConnectorDB",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      },
+      "logging": false
+    },
+    "hatDB": {
+      "database": "APLAS_356_HAT",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      }
+    },
+    "kaynakDB": {
+      "database": "APLAS_QP",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      }
+    },
+    "delmeDB": {
+      "database": "APLAS_BDM",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      }
+    },
+    "jitDB": {
+      "database": "fjit",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mysql",
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "decimalNumbers": true
+      },
+      "retry": {
+      "max": 3,
+      "backoffBase": 2000,
+      "backoffExponent": 1.5
+    }
+      
+    },
+    "vwSpoilerKapama": {
+      "database": "APLAS_VW_SPOILER_HAT",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql", 
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      }
+    },
+    "vwRLine": {
+      "database": "APLAS_VW_R_LINE",
+      "host": "XX.XX.X.XXX",
+      "dialect": "mssql", 
+      "username": "USERNAME",
+      "password": "PASSWORD",
+      "define": {
+        "freezeTableName": true,
+        "timestamps": true
+      },
+      "dialectOptions": {
+        "options": {
+          "instanceName": "SQLEXPRESS"
+        }
+      }
+    }
+  }
+}
+
+
